@@ -6,9 +6,7 @@
     <title>TechFox - Loja Virtual Gamer</title>
 
     <style>
-        /* ==========================================================================
-           1. RESET E VARIÁVEIS DE TEMA (DARK GAMER)
-           ========================================================================== */
+       
         * {
             box-sizing: border-box;
             margin: 0;
@@ -16,13 +14,13 @@
         }
 
         :root {
-            --bg-principal: #0f172a;    /* Azul super escuro */
-            --bg-card: #1e293b;         /* Azul escuro intermediário */
-            --texto-principal: #f8fafc; /* Branco suave */
-            --texto-mutado: #94a3b8;    /* Cinza claro */
-            --cor-ciano: #38bdf8;       /* Azul gamer / Destaques */
-            --cor-verde: #10b981;       /* Verde para botões e ações */
-            --cor-verde-hover: #059669; /* Verde escuro para efeito hover */
+            --bg-principal: #0f172a;    
+            --bg-card: #1e293b;         
+            --texto-principal: #f8fafc; 
+            --texto-mutado: #94a3b8;    
+            --cor-ciano: #38bdf8;       
+            --cor-verde: #10b981;      
+            --cor-verde-hover: #059669; 
             --borda-suave: #334155;
         }
 
@@ -33,15 +31,11 @@
             padding: 20px;
             line-height: 1.6;
         }
-
-        /* ==========================================================================
-           2. CABEÇALHO, LOGO E MENUS SUPERIORES
-           ========================================================================== */
-        header {
+               header {
             text-align: center;
             margin-bottom: 2rem;
         }
-
+    
         .logo-container {
             display: flex;
             justify-content: center;
@@ -160,10 +154,6 @@
             margin-top: 15px;
             font-weight: 600;
         }
-
-        /* ==========================================================================
-           3. ESTRUTURA PRINCIPAL (GRID)
-           ========================================================================== */
         main {
             max-width: 1100px;
             margin: 0 auto;
@@ -187,10 +177,6 @@
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
             padding: 20px;
         }
-
-        /* ==========================================================================
-           4. VITRINE DE PRODUTOS
-           ========================================================================== */
         .vitrine h2 {
             color: var(--cor-ciano);
             margin-bottom: 20px;
@@ -248,10 +234,6 @@
             border-radius: 8px;
             padding: 10px;
         }
-
-        /* ==========================================================================
-           5. CARRINHO DE COMPRAS
-           ========================================================================== */
         .carrinho-secao h2 {
             color: var(--cor-ciano);
             margin-bottom: 15px;
@@ -299,10 +281,6 @@
             padding-top: 0.5rem;
             margin-top: 0.5rem;
         }
-
-        /* ==========================================================================
-           6. FORMULÁRIO DE CHECKOUT
-           ========================================================================== */
         .formulario-secao {
             display: none;
             animation: fadeIn 0.4s ease-in-out;
@@ -359,10 +337,6 @@
         .form-grupo input:focus, .form-grupo select:focus {
             border-color: var(--cor-ciano);
         }
-
-        /* ==========================================================================
-           7. BOTÕES E ALERTAS
-           ========================================================================== */
         button, input[type="button"], input[type="submit"] {
             background-color: var(--cor-verde);
             color: #ffffff;
@@ -412,36 +386,27 @@
 
     <header id="topo-pagina">
         <div class="logo-container">
-            <!-- SUA IMAGEM LOCAL (Logo_2.png) -->
             <img src="https://png.pngtree.com/png-vector/20241009/ourlarge/pngtree-fox-mouth-icon-png-image_14038360.png" alt="Logo TechFox" class="logo-img">
         </div>
 
         <h1>TechFox</h1>
         <p class="subtitulo">Inovação ao seu alcance • Loja Virtual Gamer</p>
-        
-        <!-- TRÊS MENUS ABAIXO DO TÍTULO PRINCIPAL -->
         <nav class="nav-menu-topo">
             <button class="btn-aba" onclick="alternarMenu('sobre', this)">Sobre a Loja</button>
             <button class="btn-aba" onclick="alternarMenu('historia', this)">Nossa História</button>
             <button class="btn-aba" onclick="alternarMenu('nome', this)">Por que TechFox?</button>
         </nav>
-
-        <!-- MENU 1: SOBRE A LOJA -->
         <div id="sobre" class="painel-info">
             <h2>A TechFox é uma loja virtual onde você consegue comprar acessórios incríveis para o seu setup gamer. 
             Nós oferecemos frete grátis para as suas compras e, além disso, a cada pedido acima de R$ 150,00 você ganha um desconto especial de 10%! 
             Confira os nossos produtos logo abaixo:</h2>
         </div>
-
-        <!-- MENU 2: NOSSA HISTÓRIA -->
         <div id="historia" class="painel-info">
             <h3>Nossa História</h3>
             <p>A TechFox nasceu da união entre a paixão pelo universo dos jogos e a busca incansável por alta performance.</p>
             <p>Percebendo que o mercado gamer muitas vezes exigia escolher entre design impecável e desempenho de ponta, decidimos criar uma plataforma completa para simplificar essa busca.</p>
-            <p>Surgimos com o propósito de entregar acessórios de alta qualidade — de mouses ultraprecisos a teclados mecânicos responsivos —, permitindo que cada jogador monte o setup dos seus sonhos sem complicações e com condições acessíveis.</p>
+            <p>Surgimos com o propósito de entregar acessórios de alta qualidade de mouses ultraprecisos a teclados mecânicos responsivos, permitindo que cada jogador monte o setup dos seus sonhos sem complicações e com condições acessíveis.</p>
         </div>
-
-        <!-- MENU 3: POR QUE TECHFOX -->
         <div id="nome" class="painel-info">
             <h3>Por que "TechFox"?</h3>
             <p><strong>Tech (Tecnologia):</strong> Representa o nosso compromisso com a inovação, a busca por componentes de alta performance, agilidade no processamento de pedidos e soluções inteligentes para o setup gamer.</p>
@@ -451,7 +416,6 @@
     </header>
 
     <main>
-        <!-- VITRINE DE PRODUTOS -->
         <section class="vitrine">
             <h2>Nossos Produtos</h2>
             <ol class="produtos-lista">
@@ -477,8 +441,6 @@
                 </li>
             </ol>
         </section>
-
-        <!-- CARRINHO DE COMPRAS -->
         <section class="carrinho-secao">
             <h2>Seu Carrinho</h2>
             <ul id="carrinho-lista" class="carrinho-lista">
@@ -507,8 +469,6 @@
                 </button>
             </div>
         </section>
-
-        <!-- FORMULÁRIO DE CHECKOUT -->
         <section id="secao-checkout" class="formulario-secao full-width">
             <h2>Dados para Entrega e Pagamento</h2>
             <form id="form-checkout" onsubmit="concluirPedido(event)">
@@ -544,7 +504,6 @@
     </main>
 
     <script>
-        // Lógica dos Menus do Topo
         function alternarMenu(idPainel, botaoClicado) {
             const painelAlvo = document.getElementById(idPainel);
             const estaAtivo = painelAlvo.classList.contains('ativo');
@@ -557,8 +516,6 @@
                 botaoClicado.classList.add('ativo');
             }
         }
-
-        // Lógica do Carrinho de Compras
         let carrinho = [];
 
         function adicionarAoCarrinho(nome, preco) {
@@ -628,15 +585,11 @@
             document.getElementById('desconto-valor').innerText = `R$ ${desconto.toFixed(2)}`;
             document.getElementById('total-valor').innerText = `R$ ${total.toFixed(2)}`;
         }
-
-        // Exibe o Formulário de Checkout
         function exibirFormularioCheckout() {
             const secaoCheckout = document.getElementById('secao-checkout');
             secaoCheckout.classList.add('ativo');
             secaoCheckout.scrollIntoView({ behavior: 'smooth' });
         }
-
-        // Conclusão e Redirecionamento
         function concluirPedido(event) {
             event.preventDefault();
 
