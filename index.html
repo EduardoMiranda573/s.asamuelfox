@@ -14,7 +14,7 @@
 
         :root {
             --bg-principal: #0f172a;    
-            --bg-card: #1e293b;        
+            --bg-card: #1e293b;         
             --texto-principal: #f8fafc; 
             --texto-mutado: #94a3b8;    
             --cor-ciano: #38bdf8;       
@@ -30,6 +30,7 @@
             padding: 20px;
             line-height: 1.6;
         }
+
         header {
             text-align: center;
             margin-bottom: 2rem;
@@ -171,6 +172,7 @@
             margin-top: 15px;
             font-weight: 600;
         }
+
         main {
             max-width: 1100px;
             margin: 0 auto;
@@ -194,6 +196,7 @@
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
             padding: 20px;
         }
+
         .vitrine h2 {
             color: var(--cor-ciano);
             margin-bottom: 20px;
@@ -251,6 +254,7 @@
             border-radius: 8px;
             padding: 10px;
         }
+
         .carrinho-secao h2 {
             color: var(--cor-ciano);
             margin-bottom: 15px;
@@ -298,6 +302,7 @@
             padding-top: 0.5rem;
             margin-top: 0.5rem;
         }
+
         .formulario-secao {
             display: none;
             animation: fadeIn 0.4s ease-in-out;
@@ -354,6 +359,7 @@
         .form-grupo input:focus, .form-grupo select:focus {
             border-color: var(--cor-ciano);
         }
+
         button, input[type="button"], input[type="submit"] {
             background-color: var(--cor-verde);
             color: #ffffff;
@@ -414,33 +420,36 @@
             <button class="btn-aba" onclick="alternarMenu('nome', this)">Por que TechFox?</button>
             <button class="btn-aba" onclick="alternarMenu('integrantes', this)">Integrantes do Projeto</button>
         </nav>
+
         <div id="sobre" class="painel-info">
             <h2>A TechFox é uma loja virtual onde você consegue comprar acessórios incríveis para o seu setup gamer. 
             Nós oferecemos frete grátis para as suas compras e, além disso, a cada pedido acima de R$ 150,00 você ganha um desconto especial de 10%! 
             Confira os nossos produtos logo abaixo:</h2>
         </div>
+
         <div id="historia" class="painel-info">
             <h3>Nossa História</h3>
             <p>A TechFox nasceu da união entre a paixão pelo universo dos jogos e a busca incansável por alta performance.</p>
             <p>Percebendo que o mercado gamer muitas vezes exigia escolher entre design impecável e desempenho de ponta, decidimos criar uma plataforma completa para simplificar essa busca.</p>
             <p>Surgimos com o propósito de entregar acessórios de alta qualidade — de mouses ultraprecisos a teclados mecânicos responsivos —, permitindo que cada jogador monte o setup dos seus sonhos sem complicações e com condições acessíveis.</p>
         </div>
+
         <div id="nome" class="painel-info">
             <h3>Por que "TechFox"?</h3>
             <p><strong>Tech (Tecnologia):</strong> Representa o nosso compromisso com a inovação, a busca por componentes de alta performance, agilidade no processamento de pedidos e soluções inteligentes para o setup gamer.</p>
             <p><strong>Fox (A Raposa):</strong> Na cultura gamer e na natureza, a raposa é o símbolo supremo da astúcia, velocidade, adaptação e inteligência. O jogador que carrega o espírito da raposa é aquele que pensa rápido, joga com estratégia e supera qualquer desafio com precisão.</p>
         </div>
+
         <div id="integrantes" class="painel-info">
-            <h3> Nossa Equipe</h3>
+            <h3>Nossa Equipe</h3>
             <ul class="lista-integrantes">
-                <li> Eduardo Miranda (@dudumiranda.09)</li>
-                <li> Enzo Zeni (@enzozsn)</li>
-                <li> Vitor Eller (@vitor.eller)</li>
-                <li> Marco Terres (@marcoterres)</li>
-                <li>João Esteves (@joãoesteves09)</li>
+                <li>Eduardo Miranda (@dudumiranda.09)</li>
+                <li>Enzo Zeni (@enzozsn)</li>
+                <li>Vitor Eller (@vitor.eller)</li>
+                <li>Marco Terres (@marcoterres)</li>
+                <li>João Esteves (@joaoesteves.09)</li>
             </ul>
         </div>
-
     </header>
 
     <main>
@@ -469,6 +478,7 @@
                 </li>
             </ol>
         </section>
+
         <section class="carrinho-secao">
             <h2>Seu Carrinho</h2>
             <ul id="carrinho-lista" class="carrinho-lista">
@@ -489,7 +499,7 @@
                     <span id="total-valor">R$ 0,00</span>
                 </div>
                 <div id="alerta-desconto">
-                     Parabéns! Desconto de 10% aplicado!
+                    Parabéns! Desconto de 10% aplicado!
                 </div>
                 
                 <button id="btn-finalizar-compra" style="margin-top: 15px;" onclick="exibirFormularioCheckout()" disabled>
@@ -497,6 +507,7 @@
                 </button>
             </div>
         </section>
+
         <section id="secao-checkout" class="formulario-secao full-width">
             <h2>Dados para Entrega e Pagamento</h2>
             <form id="form-checkout" onsubmit="concluirPedido(event)">
@@ -544,6 +555,7 @@
                 botaoClicado.classList.add('ativo');
             }
         }
+
         let carrinho = [];
 
         function adicionarAoCarrinho(nome, preco) {
@@ -613,11 +625,13 @@
             document.getElementById('desconto-valor').innerText = `R$ ${desconto.toFixed(2)}`;
             document.getElementById('total-valor').innerText = `R$ ${total.toFixed(2)}`;
         }
+
         function exibirFormularioCheckout() {
             const secaoCheckout = document.getElementById('secao-checkout');
             secaoCheckout.classList.add('ativo');
             secaoCheckout.scrollIntoView({ behavior: 'smooth' });
         }
+
         function concluirPedido(event) {
             event.preventDefault();
 
